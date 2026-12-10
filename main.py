@@ -7,7 +7,7 @@ Deterministic, no network, no reads outside the repo.
 
 import os
 
-ENTRY = "I counted the meat in this pot before I served it, so leave your father's own alone."
+ENTRY = "I counted the meat in this pot before I served it, so don't touch your father's own."
 
 
 def main():
